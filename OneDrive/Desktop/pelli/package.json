@@ -1,0 +1,1 @@
+{ "name": "shaadi-cab-wedding-site", "version": "1.2.0", "private": true, "engines": { "node": "22.x" }, "dependencies": { "mysql2": "^3.11.0" } }
