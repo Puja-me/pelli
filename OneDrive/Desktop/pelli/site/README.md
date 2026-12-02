@@ -7,12 +7,15 @@ Static site (plain HTML/CSS/JS, no build step) + one Vercel serverless function 
 2. Vercel > Add New Project > import the repo. Framework preset: **Other**. No build command, no output directory.
 3. Add environment variables (below), then redeploy.
 
-## Guest book backend (Supabase)
-1. Create a free project at supabase.com. SQL Editor > run `supabase.sql`.
-2. Settings > API: copy the **Project URL** and the **service_role** key.
-3. Vercel > Settings > Environment Variables: `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` (optionally `WISHES_MODERATION=on`).
-Until these are set the site runs in "preview mode" (wishes saved only in the visitor's own browser).
-Other backend (Firebase, Mongo, Airtable)? Change only `listWishes()` and `insertWish()` in `api/wishes.js`.
+## Backend: Aiven MySQL (guest book + RSVP + admin)
+1. Aiven console > your MySQL service > copy the **Service URI** (click to reveal the password).
+2. Vercel > Settings > Environment Variables: `DATABASE_URL` (the URI), `ADMIN_TOKEN` (long random string). Optional: `DB_CA` (Aiven CA certificate text), `WISHES_MODERATION=on`.
+3. Redeploy. Tables (`wishes`, `rsvps`) are created automatically on first use.
+4. Open `/admin.html`, enter the token: see RSVP totals, hide/approve/delete wishes.
+Never commit the password to GitHub or put it in front-end files. Until `DATABASE_URL` is set the site runs in "preview mode" and RSVP still goes to WhatsApp.
+
+## Before sharing the link
+Replace `https://YOUR-SITE.vercel.app` in `index.html` and `invitations.html` with your real domain (WhatsApp link previews need absolute URLs).
 
 ## Editing content
 Everything (dates, times, venues, dress codes, memes, videos) is in `js/data.js`.

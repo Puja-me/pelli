@@ -52,7 +52,8 @@ const rev=$('#rev');
 if(rev){S.events.forEach(e=>{const l=el('label','',`<input type="checkbox" value="${esc(e.name)}" ${e.date?'checked':''}> ${esc(e.name)}`);rev.append(l)});
  $('#rsvpform').onsubmit=ev=>{ev.preventDefault();const ch=[...rev.querySelectorAll('input:checked')].map(i=>i.value).join(', ')||'—';
   const msg=`Hi ${S.couple.groom} & ${S.couple.bride}! RSVP for the wedding celebrations.\n\nName: ${$('#rn').value.trim()}\nGuests: ${$('#rg').value}\nEvents: ${ch}${$('#rm').value.trim()?'\nNote: '+$('#rm').value.trim():''}`;
-  open(`https://wa.me/${S.whatsapp.number}?text=${encodeURIComponent(msg)}`,'_blank','noopener');$toast('Opening WhatsApp…')}}
+  try{fetch('/api/rsvp',{method:'POST',keepalive:true,headers:{'content-type':'application/json'},body:JSON.stringify({name:$('#rn').value,guests:$('#rg').value,events:ch,note:$('#rm').value})}).catch(()=>{})}catch{}
+  open(`https://wa.me/${S.whatsapp.number}?text=${encodeURIComponent(msg)}`,'_blank','noopener');$toast('RSVP saved. Opening WhatsApp…')}}
 /* countdown */
 const cd=$('#count');
 if(cd){const first=S.events.find(e=>e.date);const T=new Date(`${first.date}T${first.time}:00+05:30`).getTime();

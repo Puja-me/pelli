@@ -62,6 +62,7 @@ window.SITE = {
   ],
   videos: [
     { id: "full-invite",  title: "The Shaadi Cab Invitation", sub: "The full invitation · 45 sec", file: "videos/full-invite.mp4",  poster: "posters/full-invite.jpg", featured: true },
+    { id: "save-the-date", title: "Save the Date",            sub: "Hemanth & Uma Lakshmi Sai · 32 sec", file: "videos/save-the-date.mp4", poster: "posters/save-the-date.jpg" },
     { id: "haldi",        title: "Haldi",                     sub: "Wed 16 Dec · 4 PM onwards",   file: "videos/haldi.mp4",         poster: "posters/haldi.jpg" },
     { id: "sangeet",      title: "Sangeet",                   sub: "Wed 16 Dec · 7 PM",           file: "videos/sangeet.mp4",       poster: "posters/sangeet.jpg" },
     { id: "wedding",      title: "The Wedding",               sub: "Thu 17 Dec · 8:08 PM",        file: "videos/wedding.mp4",       poster: "posters/wedding.jpg" },
