@@ -11,6 +11,7 @@ window.SITE = {
     "haldi-sangeet": {
       name: "Singu Mini Functionhall A/C",
       address: "SH 45, Venugonda, Chilakaluripet, Andhra Pradesh 522616",
+      area: "Venugonda, Chilakaluripet",
       plus: "35RC+C3R",
       link: "https://maps.app.goo.gl/Bcb7Zd1f4mGE5vfb9",
       embedQuery: "Singu Mini Functionhall A/C, Venugonda, Chilakaluripet, Andhra Pradesh 522616",
@@ -18,7 +19,8 @@ window.SITE = {
     },
     "wedding": {
       name: "Nannapaneni Venkataratnam Conventions",
-      address: "Chilakaluripet, Andhra Pradesh 522616",
+      address: "G.T. Road, N.R.T. Center, Chilakaluripet, Palnadu Dist., Andhra Pradesh 522616",
+      area: "G.T. Road, N.R.T. Center, Chilakaluripet",
       plus: "35W8+JF6",
       link: "https://maps.app.goo.gl/QzWk2ihwwLe99YtM6",
       embedQuery: "Nannapaneni Venkataratnam Conventions, Chilakaluripet, Andhra Pradesh 522616",
@@ -69,6 +71,59 @@ window.SITE = {
       warn: "Muhurtham 8:08, dinner 8:00... mee priority emito memu chustam"
     }
   ],
+
+  invitationText: `🚨 BREAKING NEWS 🚨
+"Pappu annam eppudu pedatav ra?" 🍛
+ANSWER VACHESINDI!! 😎
+
+💍 *Hemanth* ❤️ *Uma Lakshmi Sai* 💍
+Single life ki TATA 👋 Married life ki SWAGATAM 🙏
+
+Mee presence compulsory. "Konchem busy" lanti excuses accept cheyabadavu 🙅‍♂️
+
+💛 *HALDI* 💛
+_Free facial, pasupu sponsored by family_ 😂
+📅 Wednesday, 16th December 2026
+⏰ 4:00 PM onwards
+📍 Singu Mini Functionhall A/C, Venugonda, Chilakaluripet
+🗺️ https://maps.app.goo.gl/Bcb7Zd1f4mGE5vfb9
+⚠️ Kotha batta vesukosthe mee risk!
+
+🪩 *SANGEET* 🕺
+_Mama gari nagin dance LIVE_ 🐍
+📅 Wednesday, 16th December 2026
+⏰ 7:00 PM onwards
+📍 Singu Mini Functionhall A/C, Venugonda, Chilakaluripet
+🗺️ https://maps.app.goo.gl/Bcb7Zd1f4mGE5vfb9
+💃 Steps raakapoyina parledu, confidence mukhyam!
+
+💐 *MUHURTHAM* 💐
+_Hemanth freedom ki last date_ 🥲
+📅 Thursday, 17th December 2026
+⏰ 8:08 PM (8:09 kaadu!)
+📍 Nannapaneni Venkataratnam Conventions, Chilakaluripet
+🗺️ https://maps.app.goo.gl/QzWk2ihwwLe99YtM6
+
+🍱 *DINNER* (Asalu main event 🤤)
+📅 Thursday, 17th December 2026
+⏰ 8 PM onwards
+📍 Wedding venue
+🤔 Muhurtham 8:08, dinner 8:00... mee priority emito memu chustam 👀
+
+👵 *Special Attraction:*
+"Nannu gurthu pattava?" aunties 😅
+"Next nuvve!" uncles 😜
+
+🎬 Invitation video & full details:
+🌐 https://pelli-seven.vercel.app/invitations
+
+📲 Vastunnara leda? WhatsApp cheyandi: +91 93903 72030
+(Plate lekka kavali kada boss 🍽️)
+
+🙏 Meeru raavali... bhojanam cheyali... maa jantani deevinchali! 🥰
+
+Prematho,
+*Hemanth, Uma Lakshmi Sai & both families* 💞`,
   attractions: [
     { quote: "Nannu gurthu pattava?", who: "aunties" },
     { quote: "Next nuvve!", who: "uncles" }

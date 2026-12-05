@@ -21,4 +21,4 @@ Everything (dates, times, venues, dress codes, memes, videos) is in `js/data.js`
 - The live address (https://pelli-seven.vercel.app) is set in `js/data.js` (`siteUrl`) and in the `<head>` of each page for link previews. Change it there if the domain changes.
 
 ## Pages
-`/` home · `/invitations` the full invitation, the traditional wedding invitation and the event clips (watch, download, share on WhatsApp).
+`/` home · `/venues` both venues with maps, day-by-day schedule and directions · `/invitations` the full invitation, the traditional wedding invitation and the event clips (watch, download, share on WhatsApp).
