@@ -29,7 +29,7 @@ section{padding:clamp(76px,10vw,128px) 0;position:relative}
 .burger span{display:block;height:2px;width:24px;background:var(--ink);margin:6px auto;transition:.3s}
 @media(max-width:900px){.burger{display:block}.links{position:fixed;inset:68px 0 auto 0;background:var(--bg);flex-direction:column;padding:16px 6vw 28px;gap:4px;transform:translateY(-130%);transition:.35s;box-shadow:0 20px 40px rgba(0,0,0,.14);align-items:stretch}.links.open{transform:none}.links a{display:block;padding:14px 16px;font-size:1rem}}
 /* hero */
-.hero{min-height:100svh;padding:110px 0 70px;overflow:hidden;background:
+.hero{position:relative;min-height:100svh;padding:110px 0 70px;overflow:hidden;background:
  radial-gradient(900px 600px at 85% 20%,rgba(255,176,60,.28),transparent 60%),radial-gradient(800px 600px at 5% 90%,rgba(226,69,126,.14),transparent 60%),linear-gradient(180deg,#fff3dc,#fff8ee 60%)}
 .hero .mandala{position:absolute;right:-220px;top:50%;width:760px;height:760px;transform:translateY(-50%);opacity:.14;animation:spin 140s linear infinite;pointer-events:none}
 @keyframes spin{to{transform:translateY(-50%) rotate(360deg)}}
@@ -230,3 +230,55 @@ footer .mono{width:130px;margin:0 auto 14px;border-radius:50%;background:#fff8ee
 @media(max-width:900px){.msg{grid-template-columns:1fr}}
 .bubble{white-space:pre-wrap;word-break:break-word;font:400 .86rem/1.55 var(--sans);background:#dcf8c6;color:#14210f;border-radius:6px 24px 24px 24px;padding:22px 24px;max-height:520px;overflow:auto;box-shadow:0 14px 34px rgba(0,0,0,.35)}
 .lost .btn.ghost{color:#fff;border-color:rgba(255,255,255,.75)}
+
+/* ===== mobile polish ===== */
+html{-webkit-text-size-adjust:100%}
+.hgrid>*{min-width:0}
+.evhead>div:last-child{min-width:0}
+@media(max-width:600px){
+ section{padding:64px 0}
+ .nav{padding:8px 0}.brand{font-size:1.35rem}.brand img{width:40px;height:40px}
+ .links{inset:56px 0 auto 0}
+ .hero{padding:92px 0 56px}
+ .hero h1{font-size:clamp(2.1rem,10.5vw,3rem);white-space:normal}
+ .hero .when{gap:10px;font-size:.74rem;margin-top:14px}.hero .when b{font-size:2rem}
+ .count{gap:8px;margin:22px 0 8px}.count div{min-width:0;flex:1;padding:10px 4px;border-radius:16px}
+ .count small{font-size:.56rem;letter-spacing:.14em}
+ .hero .btns .btn{flex:1 1 100%;justify-content:center}
+ .phone{width:min(260px,70vw);border-radius:38px;padding:9px}.phone .scr{border-radius:30px}
+ .chip{font-size:.7rem;padding:8px 11px}.chip.a{left:-2px;top:12%}.chip.b{right:-2px;bottom:12%}
+ .news .lbl{padding:10px 12px;font-size:.66rem}.mq span{font-size:.85rem;padding:0 22px}.mq span::after{margin-left:44px}
+ .cab .road{height:120px}.cab svg{width:110px;bottom:30px}
+ h2{font-size:clamp(2.1rem,9.5vw,2.8rem)}
+ .grid{grid-template-columns:1fr;gap:22px;margin-top:36px}
+ .evhead{padding:18px 18px;gap:14px}
+ .dbadge{width:62px;height:70px;border-radius:16px}.dbadge b{font-size:2rem}
+ .ev h3{font-size:clamp(1.8rem,8.4vw,2.3rem)}
+ .evb{padding:18px 18px 0}
+ .facts{grid-template-columns:1fr}
+ .ev .btns .btn{flex:1 1 auto;justify-content:center}
+ .ac{padding:26px 20px}.ac q{font-size:1.8rem}
+ .must{padding:26px 20px;border-radius:26px}
+ .vgrid{grid-template-columns:1fr;gap:22px;margin-top:36px}
+ .venue iframe{height:230px}.venue .in{padding:20px 18px 24px}.venue h3{font-size:1.8rem}
+ .venue .btns .btn{flex:1 1 auto;justify-content:center}
+ .rwrap{gap:28px;margin-top:36px}
+ .ticket{padding:26px 20px;transform:none;border-radius:26px}.ticket h3{font-size:1.9rem}
+ .two{grid-template-columns:1fr}
+ .wa{padding:16px}.wa b{font-size:1.25rem}
+ form.card{padding:22px 18px;border-radius:24px}form.card h3{font-size:1.8rem}
+ input[type=text],input[type=number],select,textarea{font-size:16px}
+ .chk label{padding:8px 12px;font-size:.85rem}
+ .wlayout{gap:28px;margin-top:36px}.list{max-height:560px}
+ .teaser{border-radius:26px;text-align:center}.teaser .btn{justify-self:center}
+ .fab{right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));padding:12px 16px}
+ .toast{max-width:90vw;text-align:center;bottom:84px}
+ footer{padding:56px 0 110px}footer h3{font-size:1.9rem}
+ .phead{padding:100px 0 10px}.pair{margin:34px auto 60px}
+ .vbig{border-radius:26px}.vmap,.vmap iframe{min-height:280px}.vinfo{padding:22px 18px 28px}.vinfo h3{font-size:2rem}
+ .day{padding:20px 18px}.lost{padding:32px 20px;border-radius:26px}
+}
+@media(max-width:360px){.count b{font-size:1.7rem}.brand span{font-size:1.2rem}.hero h1{font-size:2rem}}
+html{overflow-x:hidden}
+section,header.hero,footer,.cab,.news{overflow-x:clip}
+@media(max-width:600px){.done{right:-44px;top:14px;font-size:.6rem;padding:4px 44px}}
