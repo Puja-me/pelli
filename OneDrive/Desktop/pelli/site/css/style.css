@@ -282,3 +282,18 @@ html{-webkit-text-size-adjust:100%}
 html{overflow-x:hidden}
 section,header.hero,footer,.cab,.news{overflow-x:clip}
 @media(max-width:600px){.done{right:-44px;top:14px;font-size:.6rem;padding:4px 44px}}
+/* zoomed-out feel on phones */
+@media(max-width:600px){
+ html{font-size:14px}
+ .wrap{width:min(1160px,93vw)}
+ .hero{padding:78px 0 44px}
+ .hero .mono{width:min(104px,28vw)}
+ .hero h1{font-size:clamp(1.9rem,9.2vw,2.6rem)}
+ .hero .when b{font-size:1.8rem}
+ .count{margin:16px 0 6px}
+ .count b{font-size:1.9rem}
+ .btn{padding:12px 22px}
+ .phone{width:min(220px,62vw)}
+ .eyebrow{letter-spacing:.26em}
+ section{padding:52px 0}
+}
